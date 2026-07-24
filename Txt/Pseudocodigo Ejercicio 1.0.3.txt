@@ -1,0 +1,44 @@
+// Algoritmo en su primera version
+Algoritmo Principal()
+    // Definicion de variables
+    Entero porcentaje = 25;
+    Real equis = 50.0; // El valor esta en dolares del curso
+    Real resultado;
+    Real ahorro;
+    
+    // Operación del algoritmo
+    resultado = equis - (equis * porcentaje / 100);
+    ahorro = equis - resultado;
+
+    // Salida del resultado
+    Escribir("El precio del curso es: $" + aString(resultado));
+    Escribir("Te ahorrarias: $" + aString(ahorro));
+
+FinAlgoritmo
+
+// -------------------------------------------------------------------------- //
+// Algoritmo Refinado 
+Algoritmo Principal()
+    // Deifincion de variables
+    Real descuento, precio, ahorro, total;
+    // Asignación de variables
+    descuento = 0.25;
+    precio = 50.0;
+
+    // Operaciones del algoritmo
+    total = precio * descuento; // total = 50.0 * 0.25 
+    ahorro = precio - total; // ahorro = 50.0 - 37.5
+
+    // Salida del resultado
+    Escribir("El precio del curso es: $" + aString(total)); // El precio del curso es: $37.5
+    Escribir("Te ahorrarias: $" + aString(ahorro)); //Te ahorrarias: $12.5
+
+FinAlgoritmo
+
+// --------------------------------------------------------------------------- //
+// Mala practica
+Algoritmo Principal()
+    // Salida del resultado
+    Escribir("El precio del curso es: $" + aString(50.0 - 50.0 * 0.25)); // el precio del curso es $37.5
+    Escribir("Te ahorrarias: $" + aString(50.0 * 0.25)); //Te ahorrias: $12.5
+FinAlgoritmo

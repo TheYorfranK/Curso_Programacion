@@ -1,0 +1,29 @@
+// resolucion de problemas de pseudocodigo
+
+Algoritmo Principal ()
+    // Enunciado: Calcular el promedio de 4 temperaturas medidas en °C (Celsius) y llevarlos a °F (Fahrenhei)
+
+    // Definicion de variables
+    Real C1, C2, C3, C4, T1, T2, T3, T4;     //Siendo las Variables C(n) = a las temperaturas en °C usadas de ejemplo, y las Variables T(n) = a las temperaturas
+finales en °F;
+
+    C1 = 38
+    C2 = 1.50
+    C3 = 52.20
+    C4 = 37.20
+
+    //operacion del algoritmno
+    T1 = C1 * 1.8 + 32
+    T2 = C2 * 1.8 + 32
+    T3 = C3 * 1.8 + 32
+    T4 = C4 * 1.8 + 32
+
+    // salida del resultado
+    escribir("Dada la temperatura " + astring(C1) + "°, Su valor en Fahrenhei seria: " + astring(T1) + "°")
+    escribir("Dada la temperatura " + astring(C2) + "°, Su valor en Fahrenhei seria: " + astring(T2) + "°")
+    escribir("Dada la temperatura " + astring(C3) + "°, Su valor en Fahrenhei seria: " + astring(T3) + "°")
+    escribir("Dada la temperatura " + astring(C4) + "°, Su valor en Fahrenhei seria: " + astring(T4) + "°")
+
+Findelalgoritmo
+//________________________________________________________________________________________________________//
+

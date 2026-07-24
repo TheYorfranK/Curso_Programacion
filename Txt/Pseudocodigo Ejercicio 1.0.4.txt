@@ -1,0 +1,23 @@
+//resolucion de problemas "expreciones matematicas a Algoritmicas"
+
+    // ejercico 2.1
+    Area_Circulo = 3.1416 * R ^ 2
+
+    // ejercicio 2.2
+    r = (((x - a) ^ 2 ) + ((y - b) ^ 2)) ^ 1/2
+
+    // ejercicio 2.3
+    r = ((x ^ 2) + (y ^ 2) - (2 * a * x) - (2 * b * y) + (a ^ 2) + (b ^ 2)) ^ 1/2
+    r = ((x ^ 2 ) - (2 * x * a) + (a ^ 2) + (y ^ 2) - (2 * y * b) + (b ^ 2) ) ^ 1/2
+    r = (((x - a) ^ 2) + ((y - b) ^ 2)) ^ 1/2
+
+    // ejercicio 2.4
+    a = ((((x + c) ^ 2) + ((y - 0) ^ 2)) ^ 1/2 + (((x - c) ^ 2) + ((y - 0) ^ 2)) ^ 1/2) / 2
+    a = 2 * ((((x + c) ^ 2) + ((y - 0) ^ 2)) ^ 1/2) / 2
+    a = (((x + c) ^ 2) + ((y - 0) ^ 2)) ^ 1/2
+
+    // ejercicio 2.5
+    B = - ((1 - (((x - p) ^ 2) / a ^ 2)) / ((y - q) ^ 2)) ^ 1/2
+
+    // ejercicio 2.6
+    A = (((B1 + B2) / 2) * h)

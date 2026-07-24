@@ -1,0 +1,170 @@
+//practica #1
+//Ejercicio 8.a
+Algoritmo principal ()
+    //Enunciado: dado un polinomio cualquiera; donde 'A' es coeficiente primer termino, 'B' es el del segundo termino, 'C' es el 
+del tercer termino y 'X' el resultado del polinomio; podemos calcular la raiz usando la formula de la resolvente
+
+    //asignacion de variables
+    reales: B, C, X, A    //siendo A =/= 0
+
+    //operacion del algoritmo
+    x1 = ((-B) + ((B ^ 2) - 4 * A * C ) ^ 1/2) / (2 * A)
+    x2 = ((-B) - ((B ^ 2) - 4 * A * C ) ^ 1/2) / (2 * A)
+
+    //salida del resultado
+    escribir("la raiz del polinomio es " + astring(x1) + "y/o" + astring(x2))
+
+fin del algoritmo
+
+//____________________________________________________________________________________________//
+
+//Ejercicio 8.b
+Algoritmo principal ()
+    // hallar el area de un triangulo
+
+    //asignacion de variables
+    Entero: Area, Base, Altura
+
+    //operacion del algoritmo
+    Area = (Base * Altura) / 2
+
+    //salida del resultado
+    escribir("El area del triangulo es " + Astring(area))
+
+fin del algoritmo
+
+//___________________________________________________________________________________________________//
+
+//Ejercicio 8.c
+Algoritmo Principal()
+    //Enunciado: Calcular la hipotenusa de un triangulo rectangulo
+
+    //asignacion de Variables
+    Reales: Hip, Ca, Co
+
+    //operacion del algoritmo
+    Hip = ((Ca ^ 2) + (Co ^ 2)) ^ 1/2
+
+    //Salida del resultado
+    escribir("La hipotenusa tiene un valor de " + Astring(Hip)) 
+
+fin del algoritmo
+
+//_____________________________________________________________________________________________//
+
+//Ejercicio 8.d
+algoritmo principal()
+    //Enunciado: Encontrar el equivalente decimal de un numero romano
+
+    //asignacion de variable
+    Enteros I, V, X, D, C, L, M;        Real Total, Inicio;     String Numero
+
+    I = 1       L = 50       M = 1000             
+    V = 5       C = 100      Inicio = 0
+    X = 10      D = 500
+
+   //Entrada de datos
+    Escribir("indique un numero en Romano ")        // Indicamos el numero XXV
+    Leer(Numero)                                    // Leeria X + X + V
+
+    //operacion del Algoritmo
+    Leer(Numero)                                   
+        Leer(Numero_Caracteres)
+        si(Numero_caracter = 1) Entonces:
+            Caracter = Total
+        Sino
+            Leer(Caracter1 + Caracter2 + Caracter^n)
+            Si(caracter1 >= Caracter2) Entonces
+                Valor = Caracter1 + Caracter2
+            sino 
+                Valor = Caracter2 - Caracter1
+            Fsi;
+        Fsi
+
+        Total = Inicio + Valor
+
+    //salida del resultado
+    Escribir("El valor decimal del numero es " + Astring(Total))
+
+fin del algoritmo
+//____________________________________________________________________________________________________________________________//
+
+Ejercio 8.e
+Algoritmo principal()
+    //Pintar una Habitacion
+
+    //Asignacion de Variables
+    
+
+    //Entrada de Datos
+    Escribir("indique si la habitacion esta pintada")
+    leer(Valor)
+    si (valor = Si) Entonces
+    Escribir("La Habitacion ya esta pintada")
+    sino 
+    Hacer(Pintar) 
+
+    //Operacion de algorimo
+    Pintar = Pared + pintura
+    Area.a.pintar = Base * Altura
+
+
+
+//______________________________________________________________________________________________________________________________//
+
+Ejercicio 8.f
+Algoritmo Pincipal()
+    //Enunciado: sacar dinero de un cajero
+
+    //Asignacion de Variables
+    Real: 
+    Disponible = 25400.0
+    Monto
+
+    //Entrada de datos
+    escribir("inserte su tarjeta")
+    Leer(numero de tarjeta ingresada)
+    escribir("Indique su Clave")
+    Leer(clave)
+    Si (Numero de tarjeta + Clave =/= Base de datos) entonces
+    Escribir("error de Datos")
+    sino
+    Escribir("Usted posee $" + Astring(Disponible), "Indique el monto a retirar" )
+    leer(Monto)
+
+    //Operacion del algoritmo
+    leer(Monto)
+        Si(Monto > Disponible) entonces
+        Escribir("Error, Inserte otro monto")
+        sino
+        Escribir("Usted posee $" + Astring(Disponible-Monto))
+        Fsi
+
+    //salida de resultados
+    Expulsar(Monto)
+    Escribir("Su operacion fue Exitosa")
+
+Fin del algoritmo
+//________________________________________________________________________________________________________________________//
+
+Ejercicio 8.g
+
+Algoritmo Principal()
+
+    //Enunciado: Calcular el 12% de IVA del precio de dos articulos, informar cuanto se cancela de impuesto y cuanto es el total a pagar
+
+    //Asignacion de Variable
+
+    Entero:
+    P1, P2, Total, IVA, TIVA
+
+    //Operacion del Algoritmo
+    Total = ((P1 + P2)* IVA)
+    TIVA = (((P2 * IVA) - P2) + ((P2 * IVA) - P2))
+
+    //Salida del resultado
+    Escribir("El total de su Factura es: $" + astring(total))
+    Escribir("el total de IVA es " + Astring(TIVA))
+
+fin del Algoritmo
+

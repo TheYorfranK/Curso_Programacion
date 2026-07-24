@@ -1,0 +1,19 @@
+// resolucion de problemas de pseudocodigo
+
+Algoritmo Principal(1.3)
+    // Enunciado: Convertir una cantidad determinada de segundos a Minutos y a Horas;
+    // Asignacion de variables
+    Entero Segundos, minutos, Horas;
+    Segundos = 788400000
+
+    // operacion del algoritmo
+    minutos = segundos / 60
+    horas = minutos / 60
+
+    // salida de resultados
+    escribir(Astring(segundos) + "segundos equivalen a " + astring(minutos) + "Minutos")
+    escribir(Astring(segundos) + "segundos equivalen a " + astring(horas) + "Horas")  
+
+
+Findelalgoritmo
+//________________________________________________________________________________________________________//

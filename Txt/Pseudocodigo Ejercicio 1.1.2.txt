@@ -1,0 +1,169 @@
+Practica 2, Acciones Elementales
+Ejercicio 3
+Algoritmo Principal()
+    //Enunciado: Escribir un algoritmo que lea un numero de 4 digitos y muestre en pantalla el numero escrito en reverso
+
+    //Asignacion de Variables
+    String Numero4, Numero0
+    Caracter d1, d2, d3, d4, c1, c2, c3, c4
+
+
+    //Entrada de datos
+    Escribir("Indique un Numero de 4 Cifras a continuacion")
+    leer(Numero4)       
+
+    //Operacion del Algoritmo
+    numero4 = d1 + d2 + d3 + d4     //Asumimos que hay un comando que convierte la String "Numero4" y la separa en digitos (d)
+
+    c4 = d1
+    c3 = d2
+    c2 = d3
+    c1 = d4
+
+    nuemro0 = c1 + c2 + c3 + c4     //Asumimos que hay un comando que convierte los Caracteres en la String "Numero0"
+
+    //Salida del Resultado
+    Escribir("La inversa de su numero es " + Numero0)
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+Ejercicio 5
+Algoritmo Principal()
+    //Enunciado: Escribir un algoritmo que transforme un numero binario de cuatro bits a un numero decimal
+
+    //Asignacion de Variable
+    Entero n1, n2, n3, n4, final
+    String numero
+
+
+    //Entrada de Datos
+    Escribir("Escriba un Numero Binario de 4 Bits")
+    leer(Numero)
+
+    //Operacion del Algoritmo
+    numero = n1 + n2 + n3 + n4      //Asumiendo que hay un comando que convierte la string numero en Caracteres "n"
+    final = (n1 * (2) ^ 3) + (n2 * (2) ^ 2) + (n3 * (2) ^ 1) + (n4 * (2) ^ 0)       
+    //Aca se haria un cambio implicito de "n" como Caracter a Entero segun la asignacion
+
+    //Salida del Resultado
+    Escribir("Su numero es igual a " + Astring(final))
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+Ejercicio 6
+Algoritmo Principal()
+    //Enunciado: Escribir un algoritmo que dadas las longitudes de los Catetos de un triangulo calcule la longitud de su hipotenusa
+
+    //Asignacion de Variable
+    Entero co, ca, hip
+
+    //Entrada de Datos
+    Escribir("Indique la longitud del cateto opuesto y el cateto adyasente")
+    leer(co,ca)
+
+    //Operacion del Algoritmo
+    hip = ((co ^ 2) + (ca ^ 2)) ^ 1/2
+
+    //Salida del Resultado
+    Escribir("La hipotenusa tiene una longitud de " + Astring(hip) + " unidades")
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+Ejercicio 7
+Algoritmo Principal()
+    //Enunciado: Escribir un algoritmo que dada la distancia recorrida por un objeto y el tiempo que le tomo recorrer esa distancia,
+    //calcule su velocidad
+
+    //Asignacion de Variable
+    Real D = distancia, T = tiempo, V
+
+    //Entrada de Datos
+    Escribir("Indique la distancia recorrida")
+    leer(distancia)
+    Escribir("Ahora indique el tiempo de recorrido")
+    leer(tiempo)
+
+    //Operacion del Algoritmo
+    V = D / T
+    
+    //Salida del Resultado
+    Escribir("La velocidad del objeto es " + Astrig(V))
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+Ejercicio 8
+Algoritmo Principal()
+    //Enunciado: Escribir un algoritmo que calcule el angulo entre las agujas de un reloj analogico dada la hora exacta (horas y minutos)
+
+    //Asignacion de Variable
+    Entero hh = hora, mm = minutos
+    Caracter        //tomado en cuenta que los valores son la abscisa y la ordenada de un vector en (x,y)
+    h1 = (250,433)       h7 = (-250,-433)
+    h2 = (433,250)       h8 = (-433,-250)
+    h3 = (525,0)         h9 = (-525,0)
+    h4 = (433,-250)     h10 = (-433,250)
+    h5 = (250,-433)     h11 = (-250,433)
+    h6 = (0,-525)       h12 = (0,525)
+    Caracter
+    //Iba a escribir todas las coordenadas del minutero pero me da mas lala son ya las 12.30 pm asi que supongamos que si las puse aunque no
+    m01 = (x,y)
+    m02 = (x,y)
+    m03 = ... 
+    m59 = (x,y)
+
+    //Entrada de Datos
+    Escribir("indique la hora")
+    Leer(hora)
+    Escribir("indique por favor los minutos")
+    leer(minutos)
+
+    //Operacion del Algoritmo
+    "h" + hh = (x1,y1)      //aca concatenamos la hora ingresada con el caracter h, para asi determinar el vector a usar
+    "m"+ mm = (x2,y2)       //aca concatenamos los minutos ingresados con el caracter m, para asi determinar el vector a usar
+    R = ((y2 - y1)/(x2 - x1))
+    Angulo = tan^-1 (R)
+
+    //Salida del Resultado
+    Escribir("el angulo entre las agujas es " + Astring(Angulo))
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+Ejercicio 9
+Algoritmo Principal()
+    //Enunciado: escribir un algoritmo que tome como entrada la base y la altura de un triangulo, el radio de un circulo y determine si 
+    // el triangulo tiene mas area que el circulo
+
+    //Asignacion de Variable
+    Entero base = b, altura = a, radio = r
+    Real PI = 3.1416
+
+    //Entrada de Datos
+    Escribir("Indique por favor el valor de, la base y el altura del triangulo")
+    leer(base,altura)
+    Escribir("Ahora indique el radio del circulo")
+    leer(radio)
+
+    //Operacion del Algoritmo
+    At = (b * a) ^ 2
+    Ac = PI * r ^ 2
+    R = At > Ac
+
+    //Salida del Resultado
+    Escribir("La respuesta es " + Astring(R))       //asumiendo que el resultado logico de R, se puede escribir en una String
+
+FindelAlgoritmo
+
+//_____________________________________________________________________________________//
+
+    
+
