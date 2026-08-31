@@ -211,7 +211,6 @@ elif ejercicio == 10:
                     if c_3 == 0:
                         v_3 = 0
                     else:
-                        
                         v_4 = 1
                     if c_2 == 0:
                         v_2 = 0
